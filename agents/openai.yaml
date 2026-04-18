@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Frame Analysis"
+  short_description: "本地视频抽帧、拼图、OCR 与摘要落盘"
+  default_prompt: "对本地视频执行 ffprobe、带时间戳抽帧、生成 contact sheet、OCR，并输出 summary.txt 与 ocr.json"
